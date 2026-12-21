@@ -1,0 +1,45 @@
+Package: climateR
+Type: Package
+Title: Dados Climáticos Diários por Município (Mosqlimate e Open-Meteo)
+Version: 0.4.1
+Authors@R: c(
+    person("Wagner", "Tassinari",
+           email = "wagner.tassinari@ufrrj.br",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-3799-1261"))
+  )
+Description: Permite baixar séries climáticas diárias (temperatura do ar,
+    precipitação, pressão atmosférica ao nível do mar e umidade relativa) e
+    índices de vegetação (NDVI, EVI, SAVI e NDWI) para os municípios
+    brasileiros a partir da plataforma Mosqlimate, que disponibiliza dados de
+    reanálise do Copernicus ERA5-Land e do produto MOD13Q1 (MODIS/Terra)
+    agregados por município. Variáveis que o Mosqlimate não publica - radiação
+    solar, vento, evapotranspiração, umidade e temperatura do solo, sensação
+    térmica, nuvens e VPD - são baixadas do Open-Meteo, sem cadastro, para as
+    coordenadas da sede de cada município. Traz também a previsão de até 16
+    dias e a previsão sazonal mensal do SEAS5 (até 7 meses, com anomalias),
+    ambas sem cadastro, e a comparação com a climatologia da série histórica.
+    Inclui a base de municípios do IBGE para busca por nome, controle de
+    paginação e autenticação, além de métodos de impressão, resumo e
+    visualização para inspeção das séries.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.1.0)
+Imports:
+    httr2 (>= 1.0.0),
+    jsonlite,
+    stats,
+    tools,
+    utils
+Suggests:
+    ecmwfr,
+    ggplot2 (>= 3.4.0),
+    ncdf4,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+LazyData: true
+URL: https://github.com/wtassinari/climateR
+BugReports: https://github.com/wtassinari/climateR/issues
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1

@@ -1,0 +1,39 @@
+bibentry(
+  bibtype = "Manual",
+  title = "climateR: series climaticas, de vegetacao e de previsao por municipio brasileiro",
+  author = person("Wagner", "Tassinari"),
+  year = "2026",
+  note = "Versao 0.4.1. Pacote R",
+  url = "https://github.com/wtassinari/climateR"
+)
+
+bibentry(
+  bibtype = "Misc",
+  title = "Mosqlimate: a platform to providing automatable access to data and forecasting models for arbovirus disease",
+  author = c(person("Fabiana", "Ganem"),
+             person("Lua", "Bida Vacaro"),
+             person("Eduardo", "Correa Araujo"),
+             person("Leon", "Diniz Alves"),
+             person("Leonardo", "Bastos"),
+             person("Luiz Max", "Carvalho"),
+             person("Iasmim", "Almeida"),
+             person("Asla", "Medeiros de Sa"),
+             person("Flavio", "Codeco Coelho")),
+  year = "2024",
+  eprint = "2410.18945",
+  archivePrefix = "arXiv",
+  primaryClass = "stat.AP",
+  doi = "10.48550/arXiv.2410.18945",
+  textVersion = paste("GANEM, F. et al. Mosqlimate: a platform to providing automatable",
+                      "access to data and forecasting models for arbovirus disease.",
+                      "arXiv:2410.18945, 2024.")
+)
+
+bibentry(
+  bibtype = "Misc",
+  title = "Open-Meteo.com Weather API",
+  author = person("Patrick", "Zippenfenig"),
+  year = "2023",
+  doi = "10.5281/zenodo.7970649",
+  url = "https://open-meteo.com"
+)

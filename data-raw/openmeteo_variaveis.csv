@@ -1,0 +1,41 @@
+variavel,parametro,tipo,agregacao,fator,unidade,grupo,descricao,arquivo,previsao
+temp_min,temperature_2m_min,diario,min,1,°C,temperatura,Temperatura mínima prevista a 2 m,FALSE,TRUE
+temp_med,temperature_2m_mean,diario,mean,1,°C,temperatura,Temperatura média prevista a 2 m,FALSE,TRUE
+temp_max,temperature_2m_max,diario,max,1,°C,temperatura,Temperatura máxima prevista a 2 m,FALSE,TRUE
+precip_tot,precipitation_sum,diario,sum,1,mm,chuva,Precipitação total prevista (chuva e neve),FALSE,TRUE
+prob_chuva,precipitation_probability_max,diario,max,1,%,chuva,Probabilidade máxima de precipitação no dia,FALSE,TRUE
+radiacao_global,shortwave_radiation_sum,diario,sum,1,MJ/m²,radiacao,Radiação solar global incidente (soma diária),TRUE,TRUE
+radiacao_global_med,shortwave_radiation_sum,diario,sum,11.5740741,W/m²,radiacao,Radiação solar global média diária (média das 24 h),TRUE,TRUE
+radiacao_direta,direct_radiation,horario,sum,0.0036,MJ/m²,radiacao,Radiação solar direta na horizontal (soma diária),TRUE,TRUE
+radiacao_difusa,diffuse_radiation,horario,sum,0.0036,MJ/m²,radiacao,Radiação solar difusa (soma diária),TRUE,TRUE
+radiacao_dni,direct_normal_irradiance,horario,sum,0.0036,MJ/m²,radiacao,Radiação solar direta normal à superfície (soma diária),TRUE,TRUE
+insolacao,sunshine_duration,diario,sum,0.000277777777777778,h,radiacao,Insolação: horas de sol direto pela definição da OMM,TRUE,TRUE
+et0,et0_fao_evapotranspiration,diario,sum,1,mm,evapotranspiracao,Evapotranspiração de referência FAO-56 (ET₀),TRUE,TRUE
+vento_med,wind_speed_10m_mean,diario,mean,1,m/s,vento,Velocidade média do vento a 10 m,TRUE,TRUE
+vento_max,wind_speed_10m_max,diario,max,1,m/s,vento,Velocidade máxima do vento a 10 m,TRUE,TRUE
+vento_min,wind_speed_10m_min,diario,min,1,m/s,vento,Velocidade mínima do vento a 10 m,TRUE,TRUE
+vento_100_med,wind_speed_100m,horario,mean,1,m/s,vento,Velocidade média do vento a 100 m (altura de aerogeradores),TRUE,TRUE
+rajada_max,wind_gusts_10m_max,diario,max,1,m/s,vento,Rajada máxima do vento a 10 m,TRUE,TRUE
+direcao_vento,wind_direction_10m_dominant,diario,first,1,graus,vento,Direção dominante do vento (0° = norte; 90° = leste),TRUE,TRUE
+umid_rel_med,relative_humidity_2m_mean,diario,mean,1,%,umidade,Umidade relativa média do ar a 2 m,TRUE,TRUE
+umid_rel_max,relative_humidity_2m_max,diario,max,1,%,umidade,Umidade relativa máxima do ar a 2 m,TRUE,TRUE
+umid_rel_min,relative_humidity_2m_min,diario,min,1,%,umidade,Umidade relativa mínima do ar a 2 m,TRUE,TRUE
+orvalho_med,dew_point_2m_mean,diario,mean,1,°C,umidade,Ponto de orvalho médio a 2 m,TRUE,TRUE
+vpd_med,vapour_pressure_deficit,horario,mean,1,kPa,umidade,Déficit de pressão de vapor médio,TRUE,TRUE
+vpd_max,vapour_pressure_deficit_max,diario,max,1,kPa,umidade,Déficit de pressão de vapor máximo,TRUE,TRUE
+nuvens_med,cloud_cover_mean,diario,mean,1,%,nuvens,Cobertura de nuvens média,TRUE,TRUE
+pressao_msl_med,pressure_msl_mean,diario,mean,1,hPa,pressao,Pressão ao nível do mar média,TRUE,TRUE
+horas_chuva,precipitation_hours,diario,sum,1,h,chuva,Número de horas com precipitação,TRUE,TRUE
+temp_aparente_min,apparent_temperature_min,diario,min,1,°C,temperatura,Temperatura aparente mínima (sensação térmica),TRUE,TRUE
+temp_aparente_med,apparent_temperature_mean,diario,mean,1,°C,temperatura,Temperatura aparente média (sensação térmica),TRUE,TRUE
+temp_aparente_max,apparent_temperature_max,diario,max,1,°C,temperatura,Temperatura aparente máxima (sensação térmica),TRUE,TRUE
+solo_umid_0_7,soil_moisture_0_to_7cm_mean,diario,mean,1,m³/m³,solo_umidade,Umidade volumétrica do solo entre 0 e 7 cm,TRUE,TRUE
+solo_umid_7_28,soil_moisture_7_to_28cm_mean,diario,mean,1,m³/m³,solo_umidade,Umidade volumétrica do solo entre 7 e 28 cm,TRUE,TRUE
+solo_umid_28_100,soil_moisture_28_to_100cm_mean,diario,mean,1,m³/m³,solo_umidade,Umidade volumétrica do solo entre 28 e 100 cm,TRUE,TRUE
+solo_umid_0_100,soil_moisture_0_to_100cm_mean,diario,mean,1,m³/m³,solo_umidade,Umidade volumétrica do solo entre 0 e 100 cm,TRUE,TRUE
+solo_umid_100_255,soil_moisture_100_to_255cm,horario,mean,1,m³/m³,solo_umidade,Umidade volumétrica do solo entre 100 e 255 cm,TRUE,TRUE
+solo_temp_0_7,soil_temperature_0_to_7cm_mean,diario,mean,1,°C,solo_temperatura,Temperatura do solo entre 0 e 7 cm,TRUE,TRUE
+solo_temp_7_28,soil_temperature_7_to_28cm_mean,diario,mean,1,°C,solo_temperatura,Temperatura do solo entre 7 e 28 cm,TRUE,TRUE
+solo_temp_28_100,soil_temperature_28_to_100cm_mean,diario,mean,1,°C,solo_temperatura,Temperatura do solo entre 28 e 100 cm,TRUE,TRUE
+solo_temp_0_100,soil_temperature_0_to_100cm_mean,diario,mean,1,°C,solo_temperatura,Temperatura do solo entre 0 e 100 cm,TRUE,TRUE
+solo_temp_100_255,soil_temperature_100_to_255cm,horario,mean,1,°C,solo_temperatura,Temperatura do solo entre 100 e 255 cm,TRUE,TRUE
